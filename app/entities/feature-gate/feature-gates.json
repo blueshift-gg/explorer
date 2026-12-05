@@ -1744,7 +1744,7 @@
     "testnet_activation_epoch": 957,
     "devnet_activation_epoch": 1073,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1096,
     "description": "Virtual address space related changes split off from SIMD-0219: Removing pitfalls and foot-guns from the ABI (including syscalls) and runtime."
   },
   {
@@ -1766,7 +1766,7 @@
     "testnet_activation_epoch": 958,
     "devnet_activation_epoch": 1074,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1097,
     "description": ""
   },
   {
@@ -1883,8 +1883,8 @@
     ],
     "min_jito_versions": [],
     "planned_testnet_order": null,
-    "testnet_activation_epoch": 971,
-    "devnet_activation_epoch": 1088,
+    "testnet_activation_epoch": 1097,
+    "devnet_activation_epoch": 1224,
     "comms_required": null,
     "mainnet_activation_epoch": null,
     "description": "Disable deployment of SBPFv0, SBPFv1 and SBPFv2."
@@ -1932,7 +1932,7 @@
     "testnet_activation_epoch": 977,
     "devnet_activation_epoch": 1092,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1103,
     "description": "Introduce a sol_sha512 syscall with an identical interface to sol_sha256, producing SHA-512 hashes and outputting the 64-byte result."
   },
   {
@@ -2004,7 +2004,7 @@
     "testnet_activation_epoch": 981,
     "devnet_activation_epoch": 1099,
     "comms_required": null,
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1102,
     "description": "Serialize pointers for instruction accounts to allow direct account access without requiring parsing of the account section."
   },
   {
@@ -2132,7 +2132,7 @@
     "description": "Reduce Solana's target slot time from 400ms to 200ms in four feature-gated steps:",
     "devnet_activation_epoch": 1128,
     "key": "iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW",
-    "mainnet_activation_epoch": null,
+    "mainnet_activation_epoch": 1052,
     "min_agave_versions": [
       "v4.2.0-beta.1"
     ],
@@ -2308,7 +2308,7 @@
   {
     "comms_required": null,
     "description": "This proposal changes the core consensus protocol from the current one, based on Proof-of-History and TowerBFT, to Alpenglow, specifically the Votor parts of Alpenglow. Compared to the old protocol, Alpenglow offers higher resilience and better performance.",
-    "devnet_activation_epoch": null,
+    "devnet_activation_epoch": 1167,
     "key": "A1pengvuM6JEcyNuTnMqepBKhwHE3N6PmUrdATGawhJS",
     "mainnet_activation_epoch": null,
     "min_agave_versions": [
@@ -2328,7 +2328,319 @@
     "simds": [
       "0326"
     ],
-    "testnet_activation_epoch": null,
+    "testnet_activation_epoch": 1042,
     "title": "SIMD-0326: Alpenglow: new consensus algorithm"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": 1218,
+    "key": "RMsTKfD6hZnBhhNvgGBeKNrqCNkeoP3DYYxNtcuWtRg",
+    "mainnet_activation_epoch": 1105,
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "2501babe"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0599"
+    ],
+    "testnet_activation_epoch": 1081,
+    "title": "SIMD-0599: Remove inactive stakes from stake delegations"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": 1222,
+    "key": "rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.3.0-rc.1"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "brooksprumo"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0437"
+    ],
+    "testnet_activation_epoch": 1093,
+    "title": "SIMD-0437-3: Set lamports per byte to 2575"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": 1223,
+    "key": "EhisBfVtGvEA8bVCVN5VMaYEaX6iTfoUrmcDi8LY7Kxy",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.4.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "buffalojoec"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0433"
+    ],
+    "testnet_activation_epoch": 1094,
+    "title": "SIMD-0433: Loader V3 Set Program Data to ELF Length"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "2501babe"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0290"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0290: Relax block constraint requiring valid fee-payer"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "s5o4YoA9zUrw9j4v335ncdG5PpznDBsrgM6CvUGrasA",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "alexpyattaev"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0504"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0504: Stricter shred validation"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "expHkkpN92z71GU7EwB7AXCy8Mz4kzDJFpGY1dZV9A7",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "zz-sol"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0529"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0529: big_integer mod_exp syscall"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "SeRjtX7Abiq5hQYbzdCny266oveDseHZh9tnrs2cdVC",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "samkim-crypto"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0565"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0565: Enable secp256r1 syscalls"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "FCsQnd4V52NESBhVURWYSWBbmLFzgxEZVC2WngzHzp1u",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "buffalojoec"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0690"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0690: Hash validation in Core BPF program migrations and upgrades"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "pata6uFabFDejC1U7rpmFj9s1FhmiPyWk6D51U1ksx3",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "grod220"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0567"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0567: CU-optimized ATA program"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.10.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "brooksprumo"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0437"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0437-4: Set lamports per byte to 1322"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "7AzqUCKQjoCKhWDDHgEYkTY8iRwWtuuxHogcmx1UJzR8",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "apfitzge"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0607"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0607: Remove floating point from runtime inflation"
+  },
+  {
+    "comms_required": null,
+    "description": "",
+    "devnet_activation_epoch": null,
+    "key": "ddibiks7RHZR69QXYMCmk4EZNt6WckspTqEEWv6cS38",
+    "mainnet_activation_epoch": null,
+    "min_agave_versions": [
+      "v4.5.0-beta.0"
+    ],
+    "min_fd_versions": [
+      "v26.11.0"
+    ],
+    "min_jito_versions": [],
+    "owners": [
+      "apfitzge"
+    ],
+    "planned_testnet_order": null,
+    "simd_link": [
+      ""
+    ],
+    "simds": [
+      "0550"
+    ],
+    "testnet_activation_epoch": null,
+    "title": "SIMD-0550: Double disinflation rate"
   }
 ]
